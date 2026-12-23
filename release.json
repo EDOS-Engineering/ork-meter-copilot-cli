@@ -1,32 +1,32 @@
 {
-  "version": "0.1.12",
+  "version": "0.1.13",
   "base": "https://orkmeter.com/releases/copilot-cli/",
-  "commit": "319d1ba0c70b2aab5ff1d6b6b2c719d8acffe148",
+  "commit": "b647d0fa9659af07930f271d1995872f2fea795a",
   "assets": {
     "darwin-amd64": {
       "file": "ork-meter-copilot-cli-runtime-darwin-amd64",
-      "sha256": "a5b5bb6422d1002a31f011047d98e9a9e27b401df2f1e8ba5ba11e2653688ef9",
-      "size": 15843200
+      "sha256": "c100eec39863a0f837161feea8dcc603f6ff929daf7cfdc4d528e53ac08abda2",
+      "size": 15864080
     },
     "darwin-arm64": {
       "file": "ork-meter-copilot-cli-runtime-darwin-arm64",
-      "sha256": "f97a0ed9a047eca92f9ccad96816d94674f31d61e2caa322e4111ff040eeca46",
-      "size": 14991634
+      "sha256": "b93819cb2890d4a9607a2ae7ee19460d96347fe65d7c7a0f2d9758c9d92503e3",
+      "size": 15008546
     },
     "linux-amd64": {
       "file": "ork-meter-copilot-cli-runtime-linux-amd64",
-      "sha256": "ce1876d75a37ecd5153c61b9c25b63f38ce4e76484ae933cfb333882e3e526bd",
-      "size": 16085152
+      "sha256": "46ca6add00d7a6d1740351731bbc8f2e8b7a03975115f5e5f0440ffe28404815",
+      "size": 16105632
     },
     "linux-arm64": {
       "file": "ork-meter-copilot-cli-runtime-linux-arm64",
-      "sha256": "6551a91f78b568984358a6dd05bed2233a42e8daa132792128d32ac25d7d00ab",
-      "size": 15138976
+      "sha256": "c7be5c4a729ca39764701b64375c98cccbd3f51eecad8d67008b27c1cc9032a6",
+      "size": 15204512
     },
     "windows-amd64": {
       "file": "ork-meter-copilot-cli-runtime-windows-amd64.exe",
-      "sha256": "a0348ca47e3625e999b6b60a14677c40f76bdaf7d4054579d717e7ce45e3a9c2",
-      "size": 15904768
+      "sha256": "598243e2673a6cbfd88d94d3a61ed052efedfd98ff918e27149c41ff2301b9b9",
+      "size": 15924224
     }
   }
 }
